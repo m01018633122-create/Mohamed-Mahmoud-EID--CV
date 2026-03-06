@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Mahmoud Eid | Elite CV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+overflow-x:hidden;
+}
+/* Navigation */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+.navbar button{
+background:none;
+border:none;
+color:#aaa;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+.navbar button:hover{
+color:#00f5ff;
+}
+/* Sections */
+.section{
+display:none;
+max-width:1100px;
+margin:120px auto 60px;
+padding:40px;
+background:rgba(255,255,255,0.05);
+border-radius:25px;
+backdrop-filter:blur(20px);
+box-shadow:0 15px 40px rgba(0,0,0,0.6);
+animation:fadeIn 0.8s ease;
+}
+.section.active{
+display:block;
+}
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+h1{
+font-size:42px;
+background:linear-gradient(90deg,#00f5ff,#ff00ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+h2{
+margin:30px 0 15px;
+color:#00f5ff;
+}
+.profile{
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+.profile img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #00f5ff;
+box-shadow:0 0 40px #00f5ff;
+}
+.typing{
+color:#00f5ff;
+margin-top:10px;
+font-weight:500;
+}
+.skill{
+display:inline-block;
+margin:6px;
+padding:8px 18px;
+border-radius:25px;
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+font-weight:600;
+transition:0.3s;
+}
+.skill:hover{
+transform:scale(1.1);
+}
+.card{
+margin-bottom:20px;
+padding:20px;
+border-left:4px solid #00f5ff;
+background:rgba(255,255,255,0.08);
+border-radius:15px;
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 22px;
+border-radius:25px;
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+.btn:hover{
+transform:scale(1.1);
+}
+.footer{
+text-align:center;
+margin:40px 0;
+opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<button onclick="showSection('page1')">Personal</button>
+<button onclick="showSection('page2')">Skills</button>
+<button onclick="showSection('page3')">Work History</button>
+<button onclick="showSection('page4')">Education & Languages</button>
+</div>
+
+<!-- PAGE 1 -->
+<div id="page1" class="section active">
+<div class="profile">
+<img src="mohamed.jpg.jpeg" alt="Mostafa Mahmoud profile picture">
+<div>
+<h1>Mohamed Mahmoud Eid</h1>
+<div class="typing" id="typing"></div>
+<p style="margin-top:10px;opacity:0.85;">
+📍 Cairo, Egypt <br>
+📞 01018633122 <br>
+✉️ m87437445@gmail.com
+</p>
+<a href="#" class="btn">Download CV</a>
+</div>
+</div>
+
+<h2>Professional Summary</h2>
+<p style="line-height:1.7; opacity:0.9;">
+Dynamic Internal Auditor with expertise from Grand Rotana Hotel Resort & Spa, adept at streamlining audit processes and enhancing compliance frameworks. Proven ability in data analytics and effective communication, driving informed decision-making and fostering strong relationships with stakeholders. Committed to upholding ethical standards while delivering actionable control recommendations.
+</p>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="section">
+<h2>Skills</h2>
+<div>
+<span class="skill">Daily reporting</span>
+<span class="skill">General ledger entries</span>
+<span class="skill">Internal controls</span>
+<span class="skill">Audit planning</span>
+<span class="skill">Data analytics</span>
+<span class="skill">Accounting principles</span>
+<span class="skill">Report generation</span>
+<span class="skill">Oral & written communication</span>
+<span class="skill">Policy compliance</span>
+<span class="skill">Accounting concepts</span>
+<span class="skill">Ethical standards</span>
+<span class="skill">Control recommendations</span>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="section">
+<h2>Work History</h2>
+
+<div class="card">
+<strong>Internal Auditor</strong><br>
+Grand Rotana Hotel Resort & Spa - Sharm El Sheikh, Egypt<br>
+10.2024 – 03.2025
+<ul style="margin-top:10px; line-height:1.6;">
+<li>Presented clear audit findings to management, aiding decision-making.</li>
+<li>Evaluated compliance with regulatory requirements.</li>
+<li>Performed internal audits of financial and departmental operations.</li>
+<li>Investigated discrepancies during auditing process.</li>
+<li>Collaborated with cross-functional teams to design audit plans.</li>
+<li>Reviewed financial statements for IFRS compliance.</li>
+<li>Assisted in policy development and internal controls.</li>
+<li>Streamlined audit processes, improving efficiency.</li>
+</ul>
+</div>
+
+<div class="card">
+<strong>Relationship Coordinator</strong><br>
+Al-Nokhba Hospital - Cairo, Egypt<br>
+01.2024 – 03.2024
+<ul style="margin-top:10px; line-height:1.6;">
+<li>Gathered client feedback to enhance experience.</li>
+<li>Maintained knowledge of industry trends.</li>
+<li>Collaborated on strategies to improve client satisfaction.</li>
+<li>Upsold services based on customer needs.</li>
+<li>Coordinated events and meetings.</li>
+<li>Improved communication and response times.</li>
+</ul>
+</div>
+
+<div class="card">
+<strong>Accountant</strong><br>
+Accounting Consultant Office - Cairo, Egypt<br>
+02.2023 – 01.2024
+<ul style="margin-top:10px; line-height:1.6;">
+<li>Handled daily accounting processes.</li>
+<li>Prepared financial documents and closed books.</li>
+<li>Maintained fixed asset records and depreciation schedules.</li>
+<li>Prepared and filed tax forms.</li>
+<li>Reconciled accounts and reviewed expense data.</li>
+<li>Documented cash, credit, and accrued expenses.</li>
+</ul>
+</div>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="section">
+<h2>Education</h2>
+<div class="card">
+<strong>Bachelor of Accountancy</strong><br>
+Al Azhar University - Cairo, Egypt<br>
+Graduated: 09.2022
+</div>
+
+<h2>Languages</h2>
+<p>
+Arabic: Native <br>
+English: B2 (Upper Intermediate)
+</p>
+</div>
+
+<div class="footer">
+© 2026 Mohamed Mahmoud Eid | Elite Professional CV
+</div>
+
+<script>
+/* Typing Effect */
+const text="Internal Auditor | Accounting Professional";
+let i=0;
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,50);
+}
+}
+typing();
+/* Page Switching */
+function showSection(id){
+document.querySelectorAll('.section').forEach(sec=>{
+sec.classList.remove('active');
+});
+document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
